@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1057188613085",
+    "project_id": "ejemplologin-9988e",
+    "storage_bucket": "ejemplologin-9988e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1057188613085:android:a2ed4a589020f7a84bc434",
+        "android_client_info": {
+          "package_name": "ruiz.angel.practicaautenticacionruiza"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPt-FBT2qyAgVo4OX1hW9Mwlj9_gKqbEI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
